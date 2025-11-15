@@ -1,0 +1,2 @@
+// NetworkManager placeholder
+class NetworkManager {}

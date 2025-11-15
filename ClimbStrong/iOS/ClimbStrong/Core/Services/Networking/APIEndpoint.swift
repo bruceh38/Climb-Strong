@@ -1,0 +1,2 @@
+// APIEndpoint placeholder
+enum APIEndpoint {}

@@ -1,0 +1,3 @@
+# Exercises API
+
+Placeholder docs.

@@ -1,0 +1,1 @@
+-- migration placeholder: create training_programs table

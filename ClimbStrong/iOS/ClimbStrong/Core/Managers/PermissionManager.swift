@@ -1,0 +1,2 @@
+// PermissionManager placeholder
+class PermissionManager {}

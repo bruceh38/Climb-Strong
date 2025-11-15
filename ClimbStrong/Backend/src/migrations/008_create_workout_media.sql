@@ -1,0 +1,1 @@
+-- migration placeholder: create workout_media table

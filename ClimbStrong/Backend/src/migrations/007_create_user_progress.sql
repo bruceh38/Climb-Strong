@@ -1,0 +1,1 @@
+-- migration placeholder: create user_progress table

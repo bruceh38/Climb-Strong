@@ -1,0 +1,2 @@
+// NotificationManager placeholder
+class NotificationManager {}

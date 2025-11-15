@@ -1,0 +1,2 @@
+// KeychainManager placeholder
+class KeychainManager {}

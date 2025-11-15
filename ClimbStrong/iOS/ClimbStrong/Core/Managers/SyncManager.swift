@@ -1,0 +1,2 @@
+// SyncManager placeholder
+class SyncManager {}

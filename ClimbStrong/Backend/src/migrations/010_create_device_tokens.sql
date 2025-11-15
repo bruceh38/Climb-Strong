@@ -1,0 +1,1 @@
+-- migration placeholder: create device_tokens table

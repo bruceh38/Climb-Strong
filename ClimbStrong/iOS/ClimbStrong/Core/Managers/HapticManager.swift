@@ -1,0 +1,2 @@
+// HapticManager placeholder
+class HapticManager {}

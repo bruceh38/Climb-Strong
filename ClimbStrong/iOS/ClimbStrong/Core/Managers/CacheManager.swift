@@ -1,0 +1,2 @@
+// CacheManager placeholder
+class CacheManager {}

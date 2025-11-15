@@ -1,0 +1,2 @@
+// AudioManager placeholder
+class AudioManager {}

@@ -1,0 +1,2 @@
+// WorkoutService placeholder
+class WorkoutService {}

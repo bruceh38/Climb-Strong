@@ -1,0 +1,2 @@
+// TimerManager placeholder
+class TimerManager {}

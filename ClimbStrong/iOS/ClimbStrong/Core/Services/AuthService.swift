@@ -1,0 +1,2 @@
+// AuthService placeholder
+class AuthService {}
